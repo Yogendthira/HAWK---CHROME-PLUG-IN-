@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prompt Enhancer</title>
+  <link rel="stylesheet" type="text/css" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header-container">
+      <div class="logo-container">
+        <img src="logomain.png" alt="Prompt Enhancer Logo" class="logo">
+      </div>
+      <div class="mode-container">
+        <button id="modeButton" class="small-mode-button">SELECT MODE</button>
+        <div id="modePanel" class="mode-panel hidden">
+          <div class="mode-option" data-mode="Code Generation">Code Generation</div>
+          <div class="mode-option" data-mode="Academic Writing">Academic Writing</div>
+          <div class="mode-option" data-mode="Creative Writing">Creative Writing</div>
+          <div class="mode-option" data-mode="Technical Documentation">Technical Documentation</div>
+          <div class="mode-option" data-mode="Business Communication">Business Communication</div>
+        </div>
+      </div>
+    </div>
+    <div class="input-section">
+      <textarea id="promptInput" placeholder="Enter your prompt here..."></textarea>
+    </div>
+    <div class="button-section">
+      <button id="refineButton">Refine Prompt</button>
+      <button id="copyButton">Copy to Clipboard</button>
+    </div>
+    <div class="output-section">
+      <textarea id="enhancedPrompt" readonly placeholder="Enhanced prompt will appear here..."></textarea>
+    </div>
+    <div class="status" id="status">
+      <div id="loadingSpinner" class="loading-spinner"></div>
+      <div id="statusText"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html> 

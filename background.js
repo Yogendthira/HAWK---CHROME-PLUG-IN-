@@ -1,5 +1,5 @@
 // Replace with your OpenRouter API key
-const OPENROUTER_API_KEY = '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';
+const OPENROUTER_API_KEY = 'API KEY PASTE PANNAVUM';
 const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions';
 const MODEL = 'deepseek/deepseek-r1-0528-qwen3-8b:free';
 
